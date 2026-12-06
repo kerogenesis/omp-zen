@@ -591,7 +591,15 @@ export const ZEN_IDENTITY_HEADER_NAMES = [
 export function fillZenIdentityHeaders(
 	headers: Record<string, string> | undefined,
 	sessionId: string,
-): Record<string, string> {
+): Record<string, string>;
+export function fillZenIdentityHeaders(
+	headers: Record<string, string | null> | undefined,
+	sessionId: string,
+): Record<string, string | null>;
+export function fillZenIdentityHeaders(
+	headers: Record<string, string | null> | undefined,
+	sessionId: string,
+): Record<string, string | null> {
 	const out = { ...(headers ?? {}) };
 	for (const name of ZEN_IDENTITY_HEADER_NAMES) {
 		out[name] = sessionId;

@@ -28,7 +28,7 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.19.0"
   },
   "scripts": {
     "typecheck": "tsc --noEmit"
@@ -42,9 +42,12 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "0.85.1",
-    "@earendil-works/pi-coding-agent": "0.85.1",
-    "@types/node": "^22.20.4",
+    "@earendil-works/pi-ai": "^1.8.0",
+    "@earendil-works/pi-coding-agent": "^1.8.0",
+    "@types/node": "^22.20.7",
     "typescript": "^5.7.0"
+  },
+  "overrides": {
+    "minimatch@>=11.0.6 <11.0.10": "^11.0.10"
   }
 }

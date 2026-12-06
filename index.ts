@@ -50,7 +50,7 @@ const ZEN_COMPAT_APIS = [
 let zenCompatInstalled = false;
 interface PiAiCompatModule {
 	getApiProvider?: (api: string) => { stream: Function; streamSimple: Function } | undefined;
-	registerApiProvider?: (provider: unknown, source: string) => void;
+	registerApiProvider?: (provider: never, source: string) => void;
 }
 
 async function installZenCompatTransport(): Promise<void> {
