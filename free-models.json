@@ -1,8 +1,8 @@
 {
 	"$schema": "./free-models.schema.json",
-	"generatedAt": "2026-12-12T05:31:34.803Z",
+	"generatedAt": "2026-12-12T21:50:44.772Z",
 	"source": "https://opencode.ai/v2/docs/console/models/",
-	"count": 12,
+	"count": 11,
 	"defaultModel": "big-pickle",
 	"opencodeVersion": "2.5.1",
 	"models": [
@@ -79,41 +79,6 @@
 			"contextWindow": 1048576,
 			"maxTokens": 270000,
 			"compat": {}
-		},
-		{
-			"id": "seaglass-alpha-free",
-			"name": "Seaglass Alpha Free",
-			"api": "openai-completions",
-			"endpoint": "https://opencode.ai/inference/openai/v1/chat/completions",
-			"reasoning": true,
-			"thinkingLevelMap": {
-				"off": null,
-				"minimal": "minimal",
-				"low": "low",
-				"medium": "medium",
-				"high": "high",
-				"xhigh": "xhigh",
-				"max": "max"
-			},
-			"input": [
-				"text"
-			],
-			"cost": {
-				"input": 0,
-				"output": 0,
-				"cacheRead": 0,
-				"cacheWrite": 0
-			},
-			"contextWindow": 1048576,
-			"maxTokens": 131072,
-			"compat": {
-				"maxTokensField": "max_tokens",
-				"supportsStore": false,
-				"supportsReasoningEffort": true,
-				"supportsDeveloperRole": false,
-				"supportsUsageInStreaming": false,
-				"requiresReasoningContentOnAssistantMessages": true
-			}
 		},
 		{
 			"id": "iceman-free",
