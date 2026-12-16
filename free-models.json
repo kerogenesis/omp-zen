@@ -1,6 +1,6 @@
 {
 	"$schema": "./free-models.schema.json",
-	"generatedAt": "2026-12-15T09:49:08.275Z",
+	"generatedAt": "2026-12-16T05:44:14.886Z",
 	"source": "https://opencode.ai/v2/docs/console/models/",
 	"count": 11,
 	"defaultModel": "big-pickle",
@@ -107,7 +107,7 @@
 		},
 		{
 			"id": "deepseek-v4.1-flash-free",
-			"name": "DeepSeek V4.1 Flash Free",
+			"name": "DeepSeek V4.1 Flash 1214 Free",
 			"api": "openai-completions",
 			"endpoint": "https://opencode.ai/inference/openai/v1/chat/completions",
 			"reasoning": true,
