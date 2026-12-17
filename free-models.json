@@ -1,10 +1,10 @@
 {
 	"$schema": "./free-models.schema.json",
-	"generatedAt": "2026-12-17T05:14:32.152Z",
+	"generatedAt": "2026-12-17T12:40:23.250Z",
 	"source": "https://opencode.ai/v2/docs/console/models/",
 	"count": 11,
 	"defaultModel": "big-pickle",
-	"opencodeVersion": "2.5.1",
+	"opencodeVersion": "2.6.0",
 	"models": [
 		{
 			"id": "jev-1.13-free",
