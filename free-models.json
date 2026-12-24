@@ -1,6 +1,6 @@
 {
 	"$schema": "./free-models.schema.json",
-	"generatedAt": "2026-12-23T22:42:18.576Z",
+	"generatedAt": "2026-12-24T05:30:14.008Z",
 	"source": "https://opencode.ai/v2/docs/console/models/",
 	"count": 10,
 	"defaultModel": "big-pickle",
@@ -169,7 +169,7 @@
 		},
 		{
 			"id": "hy4-flash-free",
-			"name": "Hy4 flash Free",
+			"name": "Hy4.1 flash Free",
 			"api": "openai-completions",
 			"endpoint": "https://opencode.ai/inference/openai/v1/chat/completions",
 			"reasoning": true,
